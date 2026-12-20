@@ -6,20 +6,20 @@ export const personalInfo = {
   name: "Kavindya Mallawa",
   title: "Software Engineer",
   roles: [
-    "Azure Cloud Engineer",
+    "Cloud Engineer",
     ".NET Developer",
     "Full-Stack Developer",
   ],
   bio: "Motivated and adaptable professional with strong problem solving and analytical skills. Able to develop effective solutions in fast-paced team environments, with a commitment to continuous learning, innovation and delivering value.",
-  about: `I'm a 4th-year BSc (Hons) Information Technology student at SLIIT, passionate about building scalable software solutions. My internship at Hayleys Advantis gave me deep exposure to enterprise-level .NET development, cloud architecture on Azure and modern DevOps practices.
+  about: `I'm a 4th-year BSc (Hons) Information Technology student at SLIIT, passionate about building scalable software solutions. My internship at Hayleys Advantis gave me deep exposure to enterprise-level .NET development, cloud architecture and modern DevOps practices.
 
-I thrive at the intersection of backend engineering and cloud — designing RESTful APIs, implementing distributed system patterns and deploying containerized apps. I'm equally comfortable building responsive frontends with React and Angular.
+I thrive at the intersection of software development and cloud — designing RESTful APIs, implementing distributed system patterns and deploying containerized apps. I'm equally comfortable building responsive frontends.
 
 Beyond code, I'm an active participant in the Microsoft Student Ambassador community, consistently expanding my knowledge through workshops and certifications.`,
   email: "kavindyamallawa@gmail.com",
   phone: "+9477-6032-717",
   location: "Colombo, Sri Lanka",
-  university: "SLIIT — 4th Year",
+  university: "SLIIT ",
   linkedin: "https://www.linkedin.com/in/kavindya-mallawa-12199b251/",
   github: "https://github.com/Kavindya2002",
   portfolio: "https://kavindya2002.github.io/Portfolio/",
@@ -133,6 +133,30 @@ export const projects = [
   },
 ]
 
+export const research = {
+  title: "AegisCare: Intelligent Fall Monitoring System for Elderly Care",
+  institution: "SLIIT · Faculty of Computing · Department of Information Technology",
+  tag: "Final Year Research Project",
+  summary:
+    "AegisCare is an IoT-based intelligent fall monitoring system for elderly care. Existing tools solve only one piece of the puzzle: motion only, environment only or health only. AegisCare brings them together. It recognizes activities, checks the environment, monitors the person's health, predicts risk early and sends the right alert.",
+  components: [
+    { name: "Context-Aware Activity Recognition", member: "M T K Chathuri", mine: true },
+    { name: "Environmental Risk Mapping & Smart Safety Zones", member: "D H S Diwyangi" },
+    { name: "PPG-Based Biometric Fall Risk Prediction", member: "W A H Divyanjalie" },
+    { name: "Intelligent Alert Classification (XGBoost)", member: "E D K M Kulathunga" },
+  ],
+  myComponentTitle: "My Component: Context-Aware Activity Recognition",
+  myComponent:
+    "A wearable motion sensor tracks the wearer's movement and posture, and the system understands the context of each movement: what the person was doing, which way they leaned, and whether they recovered. It warns early when balance is lost, confirms a fall only when the person stays down, and shows everything live on a dashboard with alerts and session history.",
+  deliverables: [
+    "Website for hospitals and elder-care institutions",
+    "Mobile app for caregivers",
+  ],
+  supervisor: "Mr. Uditha Dharmakeerthi",
+  coSupervisor: "Mr. Kanishka Yapa",
+  demo: "https://kavindya2002.github.io/WebsiteAegiscare/",
+}
+
 export const certifications = [
   {
     icon: "🌐",
@@ -224,7 +248,25 @@ export const certifications = [
     id: null,
     sub: "MLSA Workshop Certificate",
   },
- 
+  {
+    icon: "☁️",
+    title: "AWS Academy Graduate: Cloud Foundations",
+    issuer: "AWS Academy",
+    sub: "Training Badge · 20 course hours",
+    date: "September 22, 2026",
+    id: null,
+    link: "https://www.credly.com/go/pf1YY8sS",
+  },
+  {
+    icon: "🤖",
+    title: "Claude Code in Action",
+    issuer: "Claude Academy (Anthropic)",
+    sub: "Course Completion Badge",
+    date: "December 10, 2026",
+    id: null,
+    link: "https://academy.claude.com/verify/efe8ecffd5a25ec6e49fb0f612cf7bef",
+  },
+
 ]
 
 export const events = [

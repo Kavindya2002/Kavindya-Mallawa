@@ -1,7 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { useInView } from 'react-intersection-observer'
-import { Award } from 'lucide-react'
+import { Award, ExternalLink } from 'lucide-react'
 import { certifications } from '../assets/data/portfolioData'
 
 function FadeIn({ children, delay = 0 }) {
@@ -53,6 +53,16 @@ export default function Certifications() {
                 )}
                 {cert.id && (
                   <p className="text-xs font-mono text-slate-400 dark:text-slate-500 truncate">ID: {cert.id}</p>
+                )}
+                {cert.link && (
+                  <a
+                    href={cert.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 mt-2 text-xs font-medium text-primary-500 hover:underline"
+                  >
+                    <ExternalLink size={12} /> Verify badge
+                  </a>
                 )}
               </div>
             </motion.div>
